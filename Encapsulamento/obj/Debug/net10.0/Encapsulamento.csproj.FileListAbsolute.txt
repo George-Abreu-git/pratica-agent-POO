@@ -1,0 +1,14 @@
+/home/george/Documentos/C#-praticas/POO/Encapsulamento/bin/Debug/net10.0/Encapsulamento
+/home/george/Documentos/C#-praticas/POO/Encapsulamento/bin/Debug/net10.0/Encapsulamento.deps.json
+/home/george/Documentos/C#-praticas/POO/Encapsulamento/bin/Debug/net10.0/Encapsulamento.runtimeconfig.json
+/home/george/Documentos/C#-praticas/POO/Encapsulamento/bin/Debug/net10.0/Encapsulamento.dll
+/home/george/Documentos/C#-praticas/POO/Encapsulamento/bin/Debug/net10.0/Encapsulamento.pdb
+/home/george/Documentos/C#-praticas/POO/Encapsulamento/obj/Debug/net10.0/Encapsulamento.GeneratedMSBuildEditorConfig.editorconfig
+/home/george/Documentos/C#-praticas/POO/Encapsulamento/obj/Debug/net10.0/Encapsulamento.AssemblyInfoInputs.cache
+/home/george/Documentos/C#-praticas/POO/Encapsulamento/obj/Debug/net10.0/Encapsulamento.AssemblyInfo.cs
+/home/george/Documentos/C#-praticas/POO/Encapsulamento/obj/Debug/net10.0/Encapsulamento.csproj.CoreCompileInputs.cache
+/home/george/Documentos/C#-praticas/POO/Encapsulamento/obj/Debug/net10.0/Encapsulamento.dll
+/home/george/Documentos/C#-praticas/POO/Encapsulamento/obj/Debug/net10.0/refint/Encapsulamento.dll
+/home/george/Documentos/C#-praticas/POO/Encapsulamento/obj/Debug/net10.0/Encapsulamento.pdb
+/home/george/Documentos/C#-praticas/POO/Encapsulamento/obj/Debug/net10.0/Encapsulamento.genruntimeconfig.cache
+/home/george/Documentos/C#-praticas/POO/Encapsulamento/obj/Debug/net10.0/ref/Encapsulamento.dll

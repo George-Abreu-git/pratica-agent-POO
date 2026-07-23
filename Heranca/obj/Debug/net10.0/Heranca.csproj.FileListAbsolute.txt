@@ -1,0 +1,14 @@
+/home/george/Documentos/C#-praticas/POO/Heranca/bin/Debug/net10.0/Heranca
+/home/george/Documentos/C#-praticas/POO/Heranca/bin/Debug/net10.0/Heranca.deps.json
+/home/george/Documentos/C#-praticas/POO/Heranca/bin/Debug/net10.0/Heranca.runtimeconfig.json
+/home/george/Documentos/C#-praticas/POO/Heranca/bin/Debug/net10.0/Heranca.dll
+/home/george/Documentos/C#-praticas/POO/Heranca/bin/Debug/net10.0/Heranca.pdb
+/home/george/Documentos/C#-praticas/POO/Heranca/obj/Debug/net10.0/Heranca.GeneratedMSBuildEditorConfig.editorconfig
+/home/george/Documentos/C#-praticas/POO/Heranca/obj/Debug/net10.0/Heranca.AssemblyInfoInputs.cache
+/home/george/Documentos/C#-praticas/POO/Heranca/obj/Debug/net10.0/Heranca.AssemblyInfo.cs
+/home/george/Documentos/C#-praticas/POO/Heranca/obj/Debug/net10.0/Heranca.csproj.CoreCompileInputs.cache
+/home/george/Documentos/C#-praticas/POO/Heranca/obj/Debug/net10.0/Heranca.dll
+/home/george/Documentos/C#-praticas/POO/Heranca/obj/Debug/net10.0/refint/Heranca.dll
+/home/george/Documentos/C#-praticas/POO/Heranca/obj/Debug/net10.0/Heranca.pdb
+/home/george/Documentos/C#-praticas/POO/Heranca/obj/Debug/net10.0/Heranca.genruntimeconfig.cache
+/home/george/Documentos/C#-praticas/POO/Heranca/obj/Debug/net10.0/ref/Heranca.dll
