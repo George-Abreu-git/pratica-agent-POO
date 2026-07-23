@@ -103,6 +103,17 @@ project.lock.json
 project.assets.json
 *.dgml
 
+# secrets / environment
+.env
+.env.*.local
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+secrets.json
+appsettings.*.local.json
+appsettings.Local.json
+
 # SVG generated files
 .svg
 *.svg
