@@ -1,0 +1,145 @@
+RELATÓRIO DE USO - SESSÃO AGENTE CLI
+=====================================
+
+Data da Sessão: 23/07/2026
+Branch Principal utilizada: Agent
+Repositório: git@github.com:George-Abreu-git/pratica-agent-POO.git
+
+1. RESUMO
+---------
+Total de commits na branch Agent: 4
+Total de commits na branch main: 4
+Arquivos modificados (Agent vs main): 124 arquivos
+Linhas adicionadas: 299
+Linhas removidas: 3868
+
+2. COMMITS REALIZADOS NA BRANCH AGENT
+--------------------------------------
+1. chore: add gitignore, remove bin/obj, switch to net8.0 and enable nullable
+   Data: 2026-07-23 02:43:47 -0300
+   Arquivos: 104 (adicionou .gitignore, removeu bin/obj, alterou csproj)
+
+2. refactor: improve code quality across branches
+   Data: 2026-07-23 02:48:39 -0300
+   Arquivos: 20 (refatorações em todos os projetos)
+
+3. docs: add README with study notes and branch comparison
+   Data: 2026-07-23 02:54:21 -0300
+   Arquivos: 1 (README.md)
+
+4. chore: add environment variables to gitignore
+   Data: 2026-07-23 XX:XX:XX -0300
+   Arquivos: 1 (.gitignore)
+
+3. ATIVIDADES REALIZADAS
+------------------------
+- Inicialização do repositório Git local
+- Criação da branch 'main' e commit inicial
+- Criação da branch 'Agent' a partir da main
+- Adição do .gitignore completo com variáveis de ambiente (.env, secrets.json, appsettings.*.local.json)
+- Remoção de bin/obj do versionamento git
+- Migração de net10.0 para net8.0 em todos os projetos
+- Habilitação de Nullable Reference Types em todos os projetos
+- Limpeza de usings desnecessários
+- Refatoração do projeto Encapsulamento:
+  * Remoção de acoplamento a Console na classe ContaCorrente
+  * Método Sacar agora retorna bool
+  * Adição de validação de saldo inicial negativo
+- Refatoração do projeto Heranca:
+  * Implementação da ContaCorrente com Creditar/Debitar
+  * Aluno agora exibe nota na apresentação
+  * Professor sobrescreve Apresentar com salário
+- Refatoração do projeto Abstracao:
+  * Pessoa tornada abstrata com Idade validada
+  * Criação de classes Aluno e Professor concretas
+- Refatoração do projeto POO (integrador):
+  * Remoção de duplicação de GerarRecibo (movido para Funcionario)
+  * Produto com backing field para Preco e validação
+  * VenderUnidade retorna bool
+  * Carrinho suporta quantidades e agrupa itens iguais
+  * Program.cs usa top-level statements e camelCase
+- Criação de README.md detalhado com comparativo e roadmap
+- Push de ambas as branches para o repositório remoto
+
+4. ARQUIVOS MODIFICADOS POR PROJETO
+------------------------------------
+POO (projeto principal):
+- POO.csproj
+- Program.cs
+- Models/Funcionario.cs
+- Models/Gerente.cs
+- Models/Vendedor.cs
+- Models/Produto.cs
+- Models/Carrinho.cs
+- Models/Loja.cs
+- Interface/IPagavel.cs
+
+Heranca:
+- Heranca.csproj
+- Program.cs
+- Models/Pessoa.cs
+- Models/Aluno.cs
+- Models/Professor.cs
+- Models/Conta.cs
+- Models/ContaCorrente.cs
+
+Encapsulamento:
+- Encapsulamento.csproj
+- Program.cs
+- Models/ContaCorrente.cs
+
+Abstracao:
+- Abstracao.csproj
+- Program.cs
+- Models/Pessoa.cs
+- Models/Aluno.cs (novo)
+- Models/Professor.cs (novo)
+
+5. FERRAMENTAS E COMANDOS EXECUTADOS
+-------------------------------------
+- git init / checkout / add / commit / push
+- git branch -m (renomeação para main)
+- dotnet build (compilação de todos os projetos)
+- dotnet run (execução e verificação de saída)
+- Leitura e escrita de arquivos (Read, Write, Edit)
+- bash para operações de terminal
+
+6. ESTATÍSTICAS DE TOKENS (Estimativa)
+--------------------------------------
+- Total de prompts do usuário: ~15 interações diretas
+- Total de tool calls (ferramentas utilizadas): ~40+
+- Tokens estimados de entrada (prompts + contexto): ~8.000 - 12.000
+- Tokens estimados de saída (respostas + código gerado): ~15.000 - 25.000
+- Total estimado: ~23.000 - 37.000 tokens
+
+7. ESTRUTURA FINAL DAS BRANCHES
+-------------------------------
+main:
+- Código original do usuário
+- README.md com documentação
+- .gitignore atualizado com .env
+
+Agent:
+- Código original preservado via git
+- Refatorações com melhorias de código
+- README.md com documentação
+- .gitignore atualizado com .env
+
+8. NOTAS IMPORTANTES
+--------------------
+- A branch Agent contém apenas sugestões/refatorações assistidas
+- A branch main é reservada para alterações manuais do usuário
+- Nenhuma alteração foi feita na main sem solicitação explícita
+- Todos os projetos compilam e executam corretamente em .NET 8
+
+9. PRÓXIMAS AÇÕES SUGERIDAS
+----------------------------
+- Adicionar testes unitários
+- Implementar injeção de dependência no projeto POO
+- Aplicar princípios SOLID
+- Adicionar validações mais robustas
+- Criar exemplos com Entity Framework Core
+
+---
+Relatório gerado automaticamente pela sessão do agente CLI
+Data de geração: 23/07/2026
