@@ -1,37 +1,40 @@
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
-
 namespace POO.Models
 {
     public class Carrinho
     {
-        private List<Produto> produtos = new List<Produto>();
+        private readonly List<(Produto Produto, int Quantidade)> itens = new();
 
-        public void AdicionarProduto(Produto p)
+        public void AdicionarProduto(Produto? produto, int quantidade = 1)
         {
-            produtos.Add(p);
+            if (produto is null)
+                throw new ArgumentNullException(nameof(produto));
+
+            if (quantidade <= 0)
+                throw new ArgumentException("Quantidade deve ser maior que zero.", nameof(quantidade));
+
+            var itemExistente = itens.FirstOrDefault(i => i.Produto == produto);
+            if (itemExistente != default)
+            {
+                itens.Remove(itemExistente);
+                itens.Add((produto, itemExistente.Quantidade + quantidade));
+            }
+            else
+            {
+                itens.Add((produto, quantidade));
+            }
         }
 
         public decimal CalcularTotal()
         {
-            decimal total =0;
-
-            foreach (Produto p in produtos)
-            {
-                total += p.Preco;
-            }
-
-            return total;
+            return itens.Sum(i => i.Produto.Preco * i.Quantidade);
         }
 
         public void ListarItens()
         {
-            foreach (Produto p in produtos)
+            foreach (var (produto, quantidade) in itens)
             {
-                p.ExibirInfo();
+                Console.WriteLine($"{produto.Nome} - {produto.Preco:C} x {quantidade} = {produto.Preco * quantidade:C}");
             }
-        } 
+        }
     }
 }

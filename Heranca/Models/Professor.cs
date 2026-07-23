@@ -1,17 +1,16 @@
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
-
 namespace Heranca.Models
 {
     public class Professor : Pessoa
     {
         public Professor(string nome) : base(nome)
         {
-            
         }
-        public double Salario{get; set;}
-         
+
+        public double Salario { get; set; }
+
+        public override void Apresentar()
+        {
+            Console.WriteLine($"Olá! Meu nome é {Nome}, tenho {Idade} anos e meu salário é R$ {Salario:F2}!");
+        }
     }
 }

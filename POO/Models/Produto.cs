@@ -1,27 +1,23 @@
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
-
 namespace POO.Models
 {
     public class Produto
     {
-        public string Nome { get; private set; }
+        public string Nome { get; private set; } = string.Empty;
+
+        private decimal preco;
         public decimal Preco
         {
-            get;
-
+            get => preco;
             private set
             {
                 if (value < 0)
-                {
-                    throw new ArgumentException("Valor não pode ser negativo.");
-                }
-                field = value;
+                    throw new ArgumentException("Valor não pode ser negativo.", nameof(Preco));
+                preco = value;
             }
         }
+
         public int Estoque { get; private set; }
+
         public Produto(string nome, decimal preco, int estoque)
         {
             Nome = nome;
@@ -29,23 +25,16 @@ namespace POO.Models
             Estoque = estoque;
         }
 
-        public void VenderUnidade(int quantidade)
+        public bool VenderUnidade(int quantidade = 1)
         {
-
             if (quantidade <= 0)
-            {
-                throw new ArgumentException("Quantidade inválida");
-            }
+                throw new ArgumentException("Quantidade inválida.", nameof(quantidade));
 
             if (quantidade > Estoque)
-            {
-                Console.WriteLine("Estoque indisponível.");
-            }
-            else
-            {
-                Estoque -= quantidade;
-            }
+                return false;
 
+            Estoque -= quantidade;
+            return true;
         }
 
         public void ExibirInfo()
@@ -53,5 +42,4 @@ namespace POO.Models
             Console.WriteLine($"Produto: {Nome}, Valor: {Preco:C}, Estoque: {Estoque}");
         }
     }
-
 }

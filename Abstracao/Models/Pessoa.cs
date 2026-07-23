@@ -1,18 +1,15 @@
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
-
 namespace Abstracao.Models
 {
-    public class Pessoa
+    public abstract class Pessoa
     {
-        public string Nome {get; set;}
-        public int Idade {get; set;}
+        public string Nome { get; set; } = string.Empty;
+        public int Idade { get; set; }
 
-        public void Apresentar()
+        protected Pessoa(string nome)
         {
-            Console.WriteLine($"Olá meu nome é {Nome} e tenho {Idade} anos");
+            Nome = nome;
         }
+
+        public abstract void Apresentar();
     }
 }
